@@ -15,6 +15,7 @@ const stockInput = document.getElementById("stock");
 const imagenArchivoInput = document.getElementById("imagenArchivo");
 const contenedorVistaPrevia = document.getElementById("contenedorVistaPrevia");
 const vistaPrevia = document.getElementById("vistaPrevia");
+const vistaPreviaImagen = document.getElementById("vistaPreviaImagen");
 const textoVistaPrevia = document.getElementById("textoVistaPrevia");
 const btnGuardar = document.getElementById("btnGuardar");
 const btnCancelar = document.getElementById("btnCancelar");
